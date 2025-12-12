@@ -1,0 +1,14 @@
+PI_TOKEN = "YOUR_TELEGRAM_BOT_TOKEN_HERE"
+
+DB_CONFIG = {
+    'host': 'YOUR_DB_HOST',
+    'user': 'YOUR_DB_USER',
+    'password': 'YOUR_DB_PASSWORD',
+    'database': 'YOUR_DB_NAME',
+    'port': 3306  # або інший порт, якщо потрібно
+}
+
+# Список ID адміністраторів вашого бота
+ADMINS = [
+    123456789,  # Замініть на свої ID
+    987654321
